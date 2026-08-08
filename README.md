@@ -1,40 +1,31 @@
 # Hi, I'm Shaurya :D
 
-Maker | Developer | Professional over-engineer  
-Building unnecessarily complex systems that *probably* work first try (they don't).
+**Registers obey me | Embedded Systems | Aerospace | Robotics**
 
----
+I'm a maker who enjoys building unnecessarily complicated things involving hardware, firmware, and questionable engineering decisions.
 
 ## Featured Projects
 
-**Hardware & Robotics** (i.e. why I need a bigger workbench)
-- [GRAVITAS](https://github.com/GoTouchGra55/GRAVITAS) - Rocket flight computer (because why use someone else's?)
-- [J.O.L.T](https://github.com/GoTouchGra55/J.O.L.T) - Custom quadruped robot (it walks... mostly)
-- [NOT-618](https://github.com/GoTouchGra55/NOT-618) - CoreXY 3D printer
-- [Duodec](https://github.com/GoTouchGra55/Duodec) - 12-key macro pad (fewer keyboard shortcuts, more problems)
+- 🚀 **[GRAVITAS](https://github.com/GoTouchGra55/GRAVITAS)** — Custom rocket flight computer  
+  *ts is a torture board. Not to be used in actual flight*
 
-**AI & Computer Vision** (teaching machines to see what I see)
-- [blackjack-agent](https://github.com/GoTouchGra55/blackjack-agent) - RL agent that beats me at cards (idk how to play cards)
+- 🤖 **[J.O.L.T](https://github.com/GoTouchGra55/J.O.L.T)** — 12-DOF quadruped robot  
+  *It walks. Mostly.*
 
-**Software** (the stuff that actually works)
-- [C-shell](https://github.com/GoTouchGra55/C-shell) - Unix/Linux shell (reinventing the wheel, one syscall at a time)
-- [Portfolio](https://github.com/GoTouchGra55/Portfolio) - where I flex my work
+- 🖨️ **[NOT-618](https://github.com/GoTouchGra55/NOT-618)** — Custom CoreXY 3D printer  
+  *Why buy one when you can spend more ~~money~~ time building one?*
 
----
+## Stuff I work on
 
-## Tech Stack
+**C/C++ · Embedded Systems · Bare-metal · PCB Design · Robotics · Aerospace · CAD**
 
-**Languages:** Python • C/C++ • JavaScript  
-**ML/Data:** PyTorch • NumPy • Pandas  
-**Web:** React • TailwindCSS • Node.js  
-**Hardware:** Arduino • ESP32 • STM32 • KiCAD • FreeCAD  
-**Superpowers:** First-principles thinking, over-engineering, eternal debugging
+I like understanding things from the hardware up — preferably down to the registers.
+
+Currently teaching silicon to obey me.
+
+**It's a work in progress.**
 
 ---
 
-## About
-
-I'm into **deep learning**, **computer vision**, **aerospace**, and **electrical engineering**. I build weird things that combine circuits, code, and questionable life choices. Always learning. Always debugging. Always building.
-
-📧 shauryatamang.dev@gmail.com  
-🌐 [shauryatamang.netlify.app](https://shauryatamang.netlify.app)
+📧 [shauryatamang.dev@gmail.com](mailto:shauryatamang.dev@gmail.com)  
+🌐 [Website](https://shauryatamang.netlify.app)
