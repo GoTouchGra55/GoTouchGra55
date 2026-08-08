@@ -6,20 +6,20 @@ I'm a maker who enjoys building unnecessarily complicated things involving hardw
 
 ## Featured Projects
 
-- 🚀 **[GRAVITAS](https://github.com/GoTouchGra55/GRAVITAS)** — Custom rocket flight computer  
+- 🚀 **[GRAVITAS](https://github.com/GoTouchGra55/GRAVITAS)** —> Custom rocket flight computer  
   *ts is a torture board. Not to be used in actual flight*
 
-- 🤖 **[J.O.L.T](https://github.com/GoTouchGra55/J.O.L.T)** — 12-DOF quadruped robot  
+- 🤖 **[J.O.L.T](https://github.com/GoTouchGra55/J.O.L.T)** —> 12-DOF quadruped robot  
   *It walks. Mostly.*
 
-- 🖨️ **[NOT-618](https://github.com/GoTouchGra55/NOT-618)** — Custom CoreXY 3D printer  
+- 🖨️ **[NOT-618](https://github.com/GoTouchGra55/NOT-618)** —> Custom CoreXY 3D printer  
   *Why buy one when you can spend more ~~money~~ time building one?*
 
 ## Stuff I work on
 
 **C/C++ · Embedded Systems · Bare-metal · PCB Design · Robotics · Aerospace · CAD**
 
-I like understanding things from the hardware up — preferably down to the registers.
+I like understanding things from the hardware up —> preferably down to the registers.
 
 Currently teaching silicon to obey me.
 
