@@ -12,7 +12,7 @@ I'm a maker who enjoys building unnecessarily complicated things involving hardw
 - 🤖 **[J.O.L.T](https://github.com/GoTouchGra55/J.O.L.T)** —> 12-DOF quadruped robot  
   *It walks. Mostly.*
   
-- 🎛️ **[ARC](https://github.com/GoTouchGra55/ARC)** -> Robot controller board
+- 🎛️ **[ARC](https://github.com/GoTouchGra55/ARC)** -> Robot controller board  
   *Control freak*
   
 - 🖨️ **[NOT-618](https://github.com/GoTouchGra55/NOT-618)** —> Custom CoreXY 3D printer  
